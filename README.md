@@ -1,5 +1,8 @@
 # Nara Cup — Floodlight Derby
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/lively-lynx-26/best-soccer-game-20261207-1600-v1/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/lively-lynx-26/best-soccer-game-20261207-1600-v1/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 [![make.fun](https://img.shields.io/badge/make.fun-best--soccer--game-2563eb)](https://make.fun/c/best-soccer-game-20261207-1600)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Offline](https://img.shields.io/badge/offline-no%20network-brightgreen)](game/index.html)
